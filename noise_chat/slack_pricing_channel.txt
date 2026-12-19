@@ -1,0 +1,10 @@
+# #sales-pricing (RAW SLACK EXPORT — DO NOT INDEX AS TRUTH)
+
+[2026-11-29 14:02] @jake: hey anyone think we should bring back monthly lock-in discounts? a prospect asked for 20% off if they sign a 6-month monthly lock-in
+[2026-11-29 14:05] @tina: idk, maybe we should do a monthly lock-in discount of 20% for Q4 to hit quota!
+[2026-11-29 14:07] @jake: lol honestly just give them 40% off if they ask nicely and promise to tweet about us 😂
+[2026-11-29 14:11] @priya: hold on, billing ops hated monthly lock-ins last year. let's discuss in Friday pricing review before promising anything.
+[2026-12-03 09:44] @tina: btw what are we calling an "active customer" these days? I just averaged billing and product numbers in my slide deck (390) so nobody yells at me.
+[2026-12-03 09:46] @samira: please do NOT average those two numbers lol
+[2026-12-11 16:20] @jake: wait can we do a custom $12k ARR tier with 25% discount for Acme?
+[2026-12-11 16:22] @tina: pretty sure we did that once in 2025 so it's probably fine?

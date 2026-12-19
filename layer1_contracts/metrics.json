@@ -1,0 +1,48 @@
+{
+  "schema_version": "1.0.0",
+  "owner_domain": "metric_disputes",
+  "metrics": {
+    "active_customer_billing": {
+      "team": "Sales & Finance",
+      "definition": "Account with at least one paid invoice settled in the last 30 days and status != 'churned'.",
+      "sql_view": "analytics.v_active_customer_billing",
+      "unit": "accounts",
+      "current_value": 412,
+      "as_of": "2026-12-18"
+    },
+    "active_customer_product": {
+      "team": "Product & Engineering",
+      "definition": "Workspace with >= 3 core workflow events from >= 2 distinct users in the last 14 days.",
+      "sql_view": "analytics.v_active_customer_product",
+      "unit": "workspaces",
+      "current_value": 368,
+      "as_of": "2026-12-18"
+    },
+    "churn_rate_annual": {
+      "team": "Finance",
+      "definition": "Annual-prepay logos not renewed within 30 days of contract end divided by logos up for renewal.",
+      "sql_view": "analytics.v_churn_rate_annual",
+      "unit": "percent",
+      "current_value": 8.4,
+      "as_of": "2026-12-18"
+    },
+    "qualified_lead": {
+      "team": "Sales",
+      "definition": "Inbound or outbound prospect matching ICP (>= 20 seats) with a completed discovery call.",
+      "sql_view": "crm.v_qualified_lead",
+      "unit": "leads",
+      "current_value": 94,
+      "as_of": "2026-12-18"
+    }
+  },
+  "ambiguous_aliases": {
+    "active_customer": [
+      "active_customer_billing",
+      "active_customer_product"
+    ],
+    "active_user": [
+      "active_customer_billing",
+      "active_customer_product"
+    ]
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "schema_version": "1.0.0",
+  "owner_domain": "sla_breach_credits",
+  "tiers": {
+    "starter": {
+      "uptime_target_pct": 99.5,
+      "first_response_hours": 24,
+      "auto_credit_eligible": false
+    },
+    "growth": {
+      "uptime_target_pct": 99.9,
+      "first_response_hours": 8,
+      "auto_credit_eligible": true,
+      "max_auto_credit_usd": 250
+    },
+    "enterprise": {
+      "uptime_target_pct": 99.95,
+      "first_response_hours": 1,
+      "auto_credit_eligible": true,
+      "max_auto_credit_usd": 2500
+    }
+  }
+}

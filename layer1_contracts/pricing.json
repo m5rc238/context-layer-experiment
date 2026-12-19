@@ -1,0 +1,29 @@
+{
+  "schema_version": "1.0.0",
+  "owner_domain": "pricing_exceptions",
+  "currency": "USD",
+  "plans": {
+    "starter": {
+      "monthly_usd": 49,
+      "annual_prepay_discount_pct": 15,
+      "max_seats": 10
+    },
+    "growth": {
+      "monthly_usd": 199,
+      "annual_prepay_discount_pct": 15,
+      "max_seats": 50
+    },
+    "enterprise": {
+      "monthly_usd": null,
+      "min_arr_usd": 25000,
+      "custom_pricing_allowed": true
+    }
+  },
+  "guardrails": {
+    "self_serve_annual_discount_pct": 15,
+    "custom_tier_min_arr_usd": 25000,
+    "monthly_lock_in_discount_allowed": false,
+    "auto_approve_max_discount_pct": 15,
+    "auto_approve_max_arr_usd": 25000
+  }
+}
