@@ -1,0 +1,142 @@
+[
+  {
+    "record_id": "REC-POL-V1",
+    "content": "Outdated Policy v1.0 (2022-2023): Full-time employees received a one-time $500 home-office equipment reimbursement with fully remote work and a 60-day receipt window.",
+    "record_type": "policy",
+    "source_refs": ["SRC-POL-001"],
+    "observed_date": "2021-12-10",
+    "valid_from": "2022-01-01",
+    "valid_until": "2023-12-31",
+    "status": "superseded",
+    "superseded_by": "REC-POL-V2",
+    "relations": [],
+    "tags": ["remote work", "equipment", "stipend", "reimbursement", "receipt", "policy"]
+  },
+  {
+    "record_id": "REC-POL-V2",
+    "content": "Original Policy v2.0 (2024-2025): Full-time employees received an $800 annual home-office equipment stipend, 1 core collaboration day per week, and a 45-day receipt window.",
+    "record_type": "policy",
+    "source_refs": ["SRC-POL-002"],
+    "observed_date": "2023-12-15",
+    "valid_from": "2024-01-01",
+    "valid_until": "2025-05-31",
+    "status": "superseded",
+    "superseded_by": "REC-POL-V3",
+    "relations": [
+      {
+        "target_id": "REC-POL-V1",
+        "relation_type": "supersedes",
+        "note": "Replaced v1.0 one-time $500 reimbursement with recurring $800 annual stipend."
+      }
+    ],
+    "tags": ["remote work", "equipment", "stipend", "reimbursement", "hybrid", "receipt", "policy"]
+  },
+  {
+    "record_id": "REC-POL-V3",
+    "content": "Current Approved Policy v3.0 (effective 2025-06-01): Full-time employees receive a $1,200 annual home-office equipment stipend, 2 core collaboration days per week (Tue/Thu), and must submit receipts within 30 days.",
+    "record_type": "policy",
+    "source_refs": ["SRC-POL-003"],
+    "observed_date": "2025-05-15",
+    "valid_from": "2025-06-01",
+    "valid_until": null,
+    "status": "active",
+    "superseded_by": null,
+    "relations": [
+      {
+        "target_id": "REC-POL-V2",
+        "relation_type": "supersedes",
+        "note": "Increased annual stipend from $800 to $1,200 and moved to 2 core days."
+      }
+    ],
+    "tags": ["remote work", "equipment", "stipend", "reimbursement", "hybrid", "receipt", "policy"]
+  },
+  {
+    "record_id": "REC-MTG-CONFLICT",
+    "content": "Informal Q4 Ops Sync note (2026-11-18): Regional Ops Lead stated new hires were being told the home-office equipment stipend is capped at $600 and teams should work 4 days per week in-office, though Policy v3.0 has not been formally amended.",
+    "record_type": "fact",
+    "source_refs": ["SRC-MTG-004"],
+    "observed_date": "2026-11-18",
+    "valid_from": "2026-11-18",
+    "valid_until": null,
+    "status": "disputed",
+    "superseded_by": null,
+    "relations": [
+      {
+        "target_id": "REC-POL-V3",
+        "relation_type": "contradicts",
+        "note": "Informal $600 cap and 4-day office guidance conflicts with ratified $1,200 stipend and 2-day hybrid policy."
+      }
+    ],
+    "tags": ["remote work", "equipment", "stipend", "hybrid", "meeting", "policy"]
+  },
+  {
+    "record_id": "REC-RES-HYP",
+    "content": "Exploratory hypothesis: Providing an ergonomic home-office equipment stipend above $1,000 may reduce voluntary attrition among remote engineers by 15-20% over 12 months (based on external benchmarks, not an internal study).",
+    "record_type": "hypothesis",
+    "source_refs": ["SRC-RES-005"],
+    "observed_date": "2026-09-10",
+    "valid_from": "2026-09-10",
+    "valid_until": null,
+    "status": "provisional",
+    "superseded_by": null,
+    "relations": [
+      {
+        "target_id": "REC-POL-V3",
+        "relation_type": "relates_to",
+        "note": "Evaluates potential retention impact of the $1,200 stipend."
+      }
+    ],
+    "tags": ["retention", "attrition", "ergonomic", "equipment", "stipend", "engineers"]
+  },
+  {
+    "record_id": "REC-OBS-AUDIT",
+    "content": "Preliminary Q3 2026 audit observation (incomplete evidence): 4 of 12 sampled equipment reimbursement claims had receipts submitted after the 30-day window; 128 remaining employees have not yet been audited.",
+    "record_type": "fact",
+    "source_refs": ["SRC-OBS-006"],
+    "observed_date": "2026-10-05",
+    "valid_from": "2026-10-05",
+    "valid_until": null,
+    "status": "provisional",
+    "superseded_by": null,
+    "relations": [
+      {
+        "target_id": "REC-POL-V3",
+        "relation_type": "relates_to",
+        "note": "Audits adherence to the 30-day receipt requirement in Policy v3.0."
+      }
+    ],
+    "tags": ["audit", "expense", "receipt", "reimbursement", "compliance", "equipment"]
+  },
+  {
+    "record_id": "REC-QST-CONTRACTOR",
+    "content": "Are part-time contractors eligible for a prorated home-office equipment stipend under Policy v3.0?",
+    "record_type": "open_question",
+    "source_refs": ["SRC-QST-007"],
+    "observed_date": "2026-11-22",
+    "valid_from": "2026-11-22",
+    "valid_until": null,
+    "status": "provisional",
+    "superseded_by": null,
+    "relations": [
+      {
+        "target_id": "REC-POL-V3",
+        "relation_type": "relates_to",
+        "note": "Unresolved eligibility scope question for Policy v3.0."
+      }
+    ],
+    "tags": ["contractor", "part-time", "eligibility", "equipment", "stipend", "policy"]
+  },
+  {
+    "record_id": "REC-DOC-ESPRESSO",
+    "content": "Building B cafeteria espresso machine must be descaled every Friday at 17:00 and water filter cartridges replaced every 90 days.",
+    "record_type": "fact",
+    "source_refs": ["SRC-DOC-008"],
+    "observed_date": "2026-08-14",
+    "valid_from": "2026-08-14",
+    "valid_until": null,
+    "status": "active",
+    "superseded_by": null,
+    "relations": [],
+    "tags": ["cafeteria", "espresso", "maintenance", "kitchen", "facilities"]
+  }
+]
